@@ -1,0 +1,98 @@
+{
+ "main": {
+  "datasets": [
+   "SCADI",
+   "MFD",
+   "colon",
+   "SRBCT",
+   "warpAR10P",
+   "warpPIE10P",
+   "lung",
+   "DBWorld",
+   "DrivFace",
+   "leukemia",
+   "ALLAML",
+   "ovarian"
+  ],
+  "N": 12,
+  "k": 5,
+  "ranks": {
+   "Fast-OSFS": 3.625,
+   "SAOLA": 2.75,
+   "Group-SAOLA": 3.5,
+   "SFS-DPSO": 3.5,
+   "SRBS-500": 1.625
+  },
+  "friedman_p": 0.008290955967838042,
+  "friedman_stat": 13.707112970711302,
+  "cd": 1.7609164280756389,
+  "holm": {
+   "Fast-OSFS": {
+    "p": 0.0019457736937391612,
+    "p_holm": 0.007783094774956645
+   },
+   "SAOLA": {
+    "p": 0.08136112923407546,
+    "p_holm": 0.08136112923407546
+   },
+   "Group-SAOLA": {
+    "p": 0.003675612117741256,
+    "p_holm": 0.011026836353223768
+   },
+   "SFS-DPSO": {
+    "p": 0.003675612117741256,
+    "p_holm": 0.011026836353223768
+   }
+  }
+ },
+ "with_eq": {
+  "datasets": [
+   "SCADI",
+   "colon",
+   "SRBCT",
+   "warpAR10P",
+   "warpPIE10P",
+   "lung",
+   "DBWorld",
+   "DrivFace",
+   "leukemia",
+   "ALLAML",
+   "ovarian"
+  ],
+  "N": 11,
+  "k": 6,
+  "ranks": {
+   "Fast-OSFS": 4.227,
+   "SAOLA": 3.0,
+   "Group-SAOLA": 3.727,
+   "SFS-DPSO": 4.364,
+   "SFS-DPSO-eq": 3.909,
+   "SRBS-500": 1.773
+  },
+  "friedman_p": 0.010816823131738693,
+  "friedman_stat": 14.895833333333337,
+  "cd": 2.273513500369777,
+  "holm": {
+   "Fast-OSFS": {
+    "p": 0.00209140504619576,
+    "p_holm": 0.00836562018478304
+   },
+   "SAOLA": {
+    "p": 0.12393428012758578,
+    "p_holm": 0.12393428012758578
+   },
+   "Group-SAOLA": {
+    "p": 0.01427957641624511,
+    "p_holm": 0.02855915283249022
+   },
+   "SFS-DPSO": {
+    "p": 0.0011626975394483097,
+    "p_holm": 0.005813487697241548
+   },
+   "SFS-DPSO-eq": {
+    "p": 0.007404695724357646,
+    "p_holm": 0.02221408717307294
+   }
+  }
+ }
+}
